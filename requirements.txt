@@ -1,0 +1,16 @@
+# Core Python dependencies for Financial RAG System
+transformers
+haystack
+llama-index
+pandas
+numpy
+scikit-learn
+torch
+yfinance
+fredapi
+sec-api
+langchain
+openai
+matplotlib
+seaborn
+pytest
